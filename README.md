@@ -27,6 +27,9 @@ Kirchhoff’s Voltage Law (KVL) states that, ‘in an electric network, the alge
 
 CIRCUIT DIAGRAM:
 
+<img width="565" height="397" alt="image" src="https://github.com/user-attachments/assets/a7cb5983-27ee-4611-a6ee-88402b835ced" />
+
+<img width="565" height="450" alt="image" src="https://github.com/user-attachments/assets/253a1429-f27a-4139-be78-dc1b5f98142c" />
 
  
 
@@ -47,13 +50,21 @@ CIRCUIT DIAGRAM:
 
 TABULATION:
  
+  <img width="493" height="361" alt="image" src="https://github.com/user-attachments/assets/cf1e4d73-29a6-4e67-bb6f-f4546537b1fc" />
+
+<img width="466" height="362" alt="image" src="https://github.com/user-attachments/assets/fadeac1b-d530-4e44-9fbf-733c8e1538f9" />
+
  
 
 CALCULATION:
 
+<img width="500" height="876" alt="image" src="https://github.com/user-attachments/assets/40901892-a4c3-4241-ac0a-b31240719497" />
+
  
 MARKS SPLIT UP:
- 
+
+ <img width="624" height="455" alt="image" src="https://github.com/user-attachments/assets/b5534b0c-7c08-4268-9863-4202137ae6ab" />
+
 
 
 RESULT:
